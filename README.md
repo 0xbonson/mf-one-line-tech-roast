@@ -9,7 +9,7 @@ text entry for the make.fun bounty u-hamsyh-one-line-tech-roast-9db19b54.
 ## Run it
 
 ```sh
-{run}
+node main.ts
 ```
 
 ---
